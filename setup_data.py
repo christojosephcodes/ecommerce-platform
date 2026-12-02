@@ -101,6 +101,46 @@ sample_products = [
         "stock": 60,
         "category_name": "Fitness",
         "image_url": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "name": "Wireless Ergonomic Mouse",
+        "description": "Contour-shaped wireless mouse with adjustable DPI, silent clicks, and USB-C charging.",
+        "price": 49.99,
+        "stock": 35,
+        "category_name": "Computer Peripherals",
+        "image_url": "https://images.unsplash.com/photo-1722437697582-18710e8ebda9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "USB-C Multiport Hub",
+        "description": "Compact aluminum hub featuring 4K HDMI output, 100W power delivery, and USB 3.2 ports.",
+        "price": 59.99,
+        "stock": 22,
+        "category_name": "Computer Peripherals",
+        "image_url": "https://images.unsplash.com/photo-1760376789487-994070337c76?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Minimalist Desk Lamp",
+        "description": "LED task lamp with touch dimming, three color temperatures, and a weighted metal base.",
+        "price": 39.50,
+        "stock": 20,
+        "category_name": "Furniture",
+        "image_url": "https://images.unsplash.com/photo-1621447980929-6638614633c8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Non-Slip Yoga Mat",
+        "description": "High-density 6mm cushioned exercise mat with textured grip for workouts and stretching.",
+        "price": 34.99,
+        "stock": 45,
+        "category_name": "Fitness",
+        "image_url": "https://images.unsplash.com/photo-1763004871583-4183d64096b1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Everyday Commuter Backpack",
+        "description": "Water-resistant 20L laptop backpack with padded 16-inch sleeve and hidden pocket.",
+        "price": 79.00,
+        "stock": 18,
+        "category_name": "Accessories",
+        "image_url": "https://images.unsplash.com/photo-1585501954260-372cec60d355?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     }
 ]
 

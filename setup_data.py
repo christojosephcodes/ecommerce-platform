@@ -141,6 +141,38 @@ sample_products = [
         "stock": 18,
         "category_name": "Accessories",
         "image_url": "https://images.unsplash.com/photo-1585501954260-372cec60d355?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Adjustable Dumbbell Set",
+        "description": "Space-saving dial-adjustable dumbbell pair ranging from 5 to 50 lbs with non-slip grip.",
+        "price": 179.99,
+        "stock": 16,
+        "category_name": "Fitness",
+        "image_url": "https://images.unsplash.com/photo-1703668984128-b506579acdd2?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Compact Standing Desk",
+        "description": "Height-adjustable sit-stand desk with smooth motorized lift and cable management tray.",
+        "price": 299.00,
+        "stock": 12,
+        "category_name": "Furniture",
+        "image_url": "https://images.unsplash.com/photo-1678799192752-5653daac08d0?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Minimalist Leather Wallet",
+        "description": "Slim bifold wallet crafted from full-grain leather with quick-access card slots.",
+        "price": 44.99,
+        "stock": 35,
+        "category_name": "Accessories",
+        "image_url": "https://images.unsplash.com/photo-1612023395494-1c4050b68647?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Classic Polarized Sunglasses",
+        "description": "Lightweight everyday frames with UV400 polarized lenses and anti-glare coating.",
+        "price": 64.99,
+        "stock": 28,
+        "category_name": "Accessories",
+        "image_url": "https://images.unsplash.com/photo-1531380096452-2c5fa9bb9589?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     }
 ]
 

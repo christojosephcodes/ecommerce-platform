@@ -224,6 +224,83 @@ sample_products = [
         "stock": 50,
         "category_name": "Electronics",
         "image_url": "https://images.unsplash.com/photo-1763161786687-43d0c9babdf0?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    # Books & Stationery (3 items)
+    {
+        "name": "Hardcover Dotted Bullet Journal",
+        "description": "A5 lay-flat notebook with 160gsm bleed-proof pages, elastic band, and ribbon bookmark.",
+        "price": 18.99,
+        "stock": 50,
+        "category_name": "Books & Stationery",
+        "image_url": "https://plus.unsplash.com/premium_photo-1685287729807-51daa164f458?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Fine-Tip Gel Pen Set",
+        "description": "Pack of 12 quick-drying 0.5mm black gel ink pens with ergonomic matte grip.",
+        "price": 14.50,
+        "stock": 65,
+        "category_name": "Books & Stationery",
+        "image_url": "https://images.unsplash.com/photo-1782829581553-3dc3bfd1569b?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Bamboo Desk Organizer Tray",
+        "description": "Multi-compartment desktop caddy for pens, sticky notes, notebooks, and small supplies.",
+        "price": 26.00,
+        "stock": 30,
+        "category_name": "Books & Stationery",
+        "image_url": "https://images.unsplash.com/photo-1644463589256-02679b9c0767?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+
+    # Personal Care (3 items)
+    {
+        "name": "Sonic Electric Toothbrush",
+        "description": "Rechargeable toothbrush with 3 brushing modes, 2-minute smart timer, and travel case.",
+        "price": 49.00,
+        "stock": 32,
+        "category_name": "Personal Care",
+        "image_url": "https://media.istockphoto.com/id/2264618607/photo/modern-sonic-electric-toothbrush-with-replacement-head-and-protective-cover.webp?a=1&b=1&s=612x612&w=0&k=20&c=DJwOhll_eeSWMpALGgH_berrS2SgkQPS7d-jSd6umnM="
+    },
+    {
+        "name": "Cordless Beard & Hair Trimmer",
+        "description": "Precision stainless steel blades with adjustable length guards and 90-minute runtime.",
+        "price": 42.99,
+        "stock": 24,
+        "category_name": "Personal Care",
+        "image_url": "https://plus.unsplash.com/premium_photo-1679448062600-fa19409db20e?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Hydrating Daily Face Moisturizer",
+        "description": "Lightweight, fragrance-free daily moisturizer with hyaluronic acid for all skin types.",
+        "price": 21.50,
+        "stock": 45,
+        "category_name": "Personal Care",
+        "image_url": "https://images.unsplash.com/photo-1763503839418-2b45c3d7a3c3?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+
+    # Apparel (3 items)
+    {
+        "name": "Heavyweight Cotton Pullover Hoodie",
+        "description": "Soft brushed fleece pullover hoodie in heathered charcoal with ribbed cuffs and hem.",
+        "price": 54.00,
+        "stock": 28,
+        "category_name": "Apparel",
+        "image_url": "https://images.unsplash.com/photo-1738486260590-23c954cf29b8?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Classic Crewneck Cotton T-Shirt",
+        "description": "Breathable 100% combed organic cotton everyday tee with a tailored regular fit.",
+        "price": 22.00,
+        "stock": 60,
+        "category_name": "Apparel",
+        "image_url": "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Canvas Everyday Low-Top Sneakers",
+        "description": "Minimalist monochrome canvas sneakers with cushioned insole and vulcanized rubber sole.",
+        "price": 58.00,
+        "stock": 22,
+        "category_name": "Apparel",
+        "image_url": "https://images.unsplash.com/photo-1627361673902-c80df14aecdd?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     }
 ]
 

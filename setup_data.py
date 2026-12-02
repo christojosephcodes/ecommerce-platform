@@ -173,6 +173,57 @@ sample_products = [
         "stock": 28,
         "category_name": "Accessories",
         "image_url": "https://images.unsplash.com/photo-1531380096452-2c5fa9bb9589?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    # Home & Kitchen (3 items)
+    {
+        "name": "Electric Gooseneck Kettle",
+        "description": "Fast-boiling stainless steel kettle with precision spout for pour-over coffee and tea.",
+        "price": 54.99,
+        "stock": 25,
+        "category_name": "Home & Kitchen",
+        "image_url": "https://images.unsplash.com/photo-1795204788957-f0181f0c0ba1?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Ceramic Coffee Mug Set",
+        "description": "Set of four stoneware mugs with comfortable handles, microwave and dishwasher safe.",
+        "price": 29.99,
+        "stock": 40,
+        "category_name": "Home & Kitchen",
+        "image_url": "https://images.unsplash.com/photo-1687158179173-b9f3eac1fde9?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Airtight Glass Food Containers",
+        "description": "Set of five borosilicate glass meal-prep containers with snap-lock leakproof lids.",
+        "price": 38.50,
+        "stock": 30,
+        "category_name": "Home & Kitchen",
+        "image_url": "https://images.unsplash.com/photo-1586585571612-bbc4176c9bf2?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+
+    # Electronics (3 items)
+    {
+        "name": "20000mAh Fast Charging Power Bank",
+        "description": "High-capacity portable battery pack with USB-C PD fast charging and LED level indicator.",
+        "price": 45.00,
+        "stock": 35,
+        "category_name": "Electronics",
+        "image_url": "https://media.istockphoto.com/id/2222431597/photo/portable-power-bank-white-color-mockup-multi-angle-views-3d-rendering.webp?a=1&b=1&s=612x612&w=0&k=20&c=ss2P7JK8VxFAC9Bj5OkI1M2EabOw_LGlXlp62mQQIBo="
+    },
+    {
+        "name": "Smart Digital Alarm Clock",
+        "description": "Bedside digital clock with dimmable LED display, indoor temperature readout, and dual alarms.",
+        "price": 27.99,
+        "stock": 28,
+        "category_name": "Electronics",
+        "image_url": "https://images.unsplash.com/photo-1754487436530-11d3140ec634?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    {
+        "name": "Universal Travel Adapter",
+        "description": "Compact all-in-one wall charger with international plug pins and dual USB ports.",
+        "price": 22.99,
+        "stock": 50,
+        "category_name": "Electronics",
+        "image_url": "https://images.unsplash.com/photo-1763161786687-43d0c9babdf0?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     }
 ]
 

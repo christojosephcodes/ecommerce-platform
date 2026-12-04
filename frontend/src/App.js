@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import axios from 'axios';
+import './App.css';
 import { CartProvider, useCart } from './CartContext';
 import {
   ShoppingBag,
@@ -366,7 +367,7 @@ function AdminDashboard({ onLogout, showToast }) {
 
   return (
     <div style={{ minHeight: '100vh', background: '#0b1329', color: '#f8fafc', fontFamily: 'Inter, system-ui, sans-serif' }}>
-      <header style={{ background: '#0f172a', borderBottom: '1px solid #1e293b', padding: '16px 32px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+      <header className="sc-admin-header">
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <div style={{ background: '#1e293b', padding: '8px', borderRadius: '8px' }}>
             <Truck color="#38bdf8" size={24} />
@@ -484,7 +485,7 @@ function AdminDashboard({ onLogout, showToast }) {
                 <Boxes color="#2563eb" size={22} />
                 <h2 style={{ fontSize: '1.2rem', fontWeight: '800', margin: 0 }}>Goods Inventory Stock Tracker</h2>
               </div>
-              <div style={{ position: 'relative', width: '300px' }}>
+              <div style={{ position: 'relative', width: '300px', maxWidth: '100%' }}>
                 <Search size={16} style={{ position: 'absolute', top: '10px', left: '12px', color: '#94a3b8' }} />
                 <input
                   type="text"
@@ -584,7 +585,7 @@ function AdminDashboard({ onLogout, showToast }) {
 
         {activeNavTab === 'active_orders' && (
           <div style={{ background: '#ffffff', borderRadius: '16px', color: '#0f172a', overflow: 'hidden', boxShadow: '0 10px 25px rgba(0,0,0,0.3)' }}>
-            <div style={{ padding: '20px 24px', borderBottom: '1px solid #e2e8f0', background: '#f8fafc', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <div style={{ padding: '20px 24px', borderBottom: '1px solid #e2e8f0', background: '#f8fafc', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '8px' }}>
               <h2 style={{ fontSize: '1.2rem', fontWeight: '800', margin: 0, display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <Activity color="#2563eb" size={22} /> Active In-Transit Orders ({activeOrders.length})
               </h2>
@@ -600,7 +601,7 @@ function AdminDashboard({ onLogout, showToast }) {
               ) : (
                 activeOrders.map((ord) => (
                   <div key={ord.id} style={{ border: '1px solid #e2e8f0', borderRadius: '12px', padding: '18px', background: '#f8fafc', display: 'flex', flexDirection: 'column', gap: '12px' }}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '8px' }}>
                       <div>
                         <strong style={{ fontSize: '1.05rem', color: '#0f172a' }}>Order #{ord.id}</strong> — Customer: <span style={{ color: '#2563eb', fontWeight: '700' }}>{ord.customer_name || ord.full_name}</span>
                         <div style={{ fontSize: '0.85rem', color: '#64748b', marginTop: '3px' }}>
@@ -642,7 +643,7 @@ function AdminDashboard({ onLogout, showToast }) {
 
         {activeNavTab === 'order_history' && (
           <div style={{ background: '#ffffff', borderRadius: '16px', color: '#0f172a', overflow: 'hidden', boxShadow: '0 10px 25px rgba(0,0,0,0.3)' }}>
-            <div style={{ padding: '20px 24px', borderBottom: '1px solid #e2e8f0', background: '#f8fafc', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <div style={{ padding: '20px 24px', borderBottom: '1px solid #e2e8f0', background: '#f8fafc', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '8px' }}>
               <h2 style={{ fontSize: '1.2rem', fontWeight: '800', margin: 0, display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <Archive color="#059669" size={22} /> Completed Order History ({deliveredOrders.length})
               </h2>
@@ -658,7 +659,7 @@ function AdminDashboard({ onLogout, showToast }) {
               ) : (
                 deliveredOrders.map((ord) => (
                   <div key={ord.id} style={{ border: '1px solid #e2e8f0', borderRadius: '12px', padding: '18px', background: '#f8fafc', display: 'flex', flexDirection: 'column', gap: '12px' }}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '8px' }}>
                       <div>
                         <strong style={{ fontSize: '1.05rem', color: '#0f172a' }}>Order #{ord.id}</strong> — Customer: <span style={{ color: '#2563eb', fontWeight: '700' }}>{ord.customer_name || ord.full_name}</span>
                         <div style={{ fontSize: '0.85rem', color: '#64748b', marginTop: '3px' }}>
@@ -716,7 +717,7 @@ function AdminDashboard({ onLogout, showToast }) {
                 />
               </div>
 
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '12px' }}>
                 <div>
                   <label style={{ fontSize: '0.85rem', fontWeight: '600', color: '#475569', display: 'block', marginBottom: '6px' }}>Category</label>
                   <select
@@ -841,7 +842,7 @@ function AdminDashboard({ onLogout, showToast }) {
       {/* EDIT PRODUCT MODAL */}
       {editingProduct && (
         <div style={{ position: 'fixed', inset: 0, background: 'rgba(15, 23, 42, 0.6)', backdropFilter: 'blur(4px)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 80, padding: '20px' }}>
-          <div style={{ background: '#ffffff', borderRadius: '16px', maxWidth: '580px', width: '100%', padding: '28px', color: '#0f172a', position: 'relative', boxShadow: '0 20px 25px -5px rgba(0,0,0,0.3)' }}>
+          <div style={{ background: '#ffffff', borderRadius: '16px', maxWidth: '580px', width: '100%', padding: '28px', color: '#0f172a', position: 'relative', boxShadow: '0 20px 25px -5px rgba(0,0,0,0.3)', maxHeight: '90vh', overflowY: 'auto' }}>
             <button
               onClick={() => setEditingProduct(null)}
               style={{ position: 'absolute', top: '16px', right: '16px', background: 'none', border: 'none', cursor: 'pointer', color: '#64748b' }}
@@ -868,7 +869,7 @@ function AdminDashboard({ onLogout, showToast }) {
                 />
               </div>
 
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '12px' }}>
                 <div>
                   <label style={{ fontSize: '0.85rem', fontWeight: '600', color: '#475569', display: 'block', marginBottom: '4px' }}>Category</label>
                   <select
@@ -1264,7 +1265,7 @@ function Storefront({ onLogout }) {
     .filter(p => {
       if (selectedCategory === 'all') return true;
       const target = normalizeCategory(selectedCategory);
-      
+
       const prodCatName = normalizeCategory(p.category_name || p.category?.name);
       const prodCatSlug = normalizeCategory(p.category?.slug || p.slug);
       const matchesId = String(p.category) === String(selectedCategory) || String(p.category?.id) === String(selectedCategory);
@@ -1283,20 +1284,20 @@ function Storefront({ onLogout }) {
   return (
     <div style={{ fontFamily: 'Inter, system-ui, sans-serif', minHeight: '100vh', background: '#f8fafc', color: '#0f172a' }}>
       {/* Top Banner */}
-      <div style={{ background: '#0f172a', color: '#94a3b8', fontSize: '0.85rem', padding: '8px 32px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+      <div className="sc-top-bar">
         <span>Use promo code <strong>SAVE10</strong> for 10% off</span>
-        <div style={{ display: 'flex', gap: '20px', alignItems: 'center' }}>
-          <span style={{ cursor: 'pointer', color: '#e2e8f0' }} onClick={handleOpenOrders}>
+        <div className="sc-top-links">
+          <span style={{ cursor: 'pointer', color: '#e2e8f0', whiteSpace: 'nowrap' }} onClick={handleOpenOrders}>
             My Orders
           </span>
 
           {currentUser ? (
-            <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
+            <div style={{ display: 'flex', gap: '12px', alignItems: 'center', whiteSpace: 'nowrap' }}>
               <span style={{ color: '#38bdf8', fontWeight: '600' }}>Hi, {currentUser}</span>
               <span style={{ cursor: 'pointer', color: '#ef4444' }} onClick={onLogout}>Log Out</span>
             </div>
           ) : (
-            <span style={{ cursor: 'pointer', color: '#38bdf8', fontWeight: 'bold' }} onClick={() => { setAuthMode('signin'); setIsAuthOpen(true); }}>
+            <span style={{ cursor: 'pointer', color: '#38bdf8', fontWeight: 'bold', whiteSpace: 'nowrap' }} onClick={() => { setAuthMode('signin'); setIsAuthOpen(true); }}>
               Sign In / Register
             </span>
           )}
@@ -1304,15 +1305,15 @@ function Storefront({ onLogout }) {
       </div>
 
       {/* Navbar */}
-      <nav style={{ background: '#ffffff', borderBottom: '1px solid #e2e8f0', padding: '16px 32px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', position: 'sticky', top: 0, zIndex: 30, boxShadow: '0 1px 3px rgba(0,0,0,0.04)' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontWeight: '800', fontSize: '1.4rem', color: '#2563eb', cursor: 'pointer' }} onClick={() => setSelectedCategory('all')}>
-          <div style={{ background: '#eff6ff', padding: '8px', borderRadius: '10px' }}>
-            <Package size={24} color="#2563eb" />
+      <nav className="sc-navbar">
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontWeight: '800', fontSize: '1.35rem', color: '#2563eb', cursor: 'pointer', flexShrink: 0 }} onClick={() => setSelectedCategory('all')}>
+          <div style={{ background: '#eff6ff', padding: '8px', borderRadius: '10px', display: 'flex' }}>
+            <Package size={22} color="#2563eb" />
           </div>
           ShopCore
         </div>
 
-        <div style={{ position: 'relative', width: '440px' }}>
+        <div className="sc-search-wrap">
           <Search size={18} style={{ position: 'absolute', top: '12px', left: '14px', color: '#94a3b8' }} />
           <input
             type="text"
@@ -1324,8 +1325,9 @@ function Storefront({ onLogout }) {
         </div>
 
         <button
+          className="sc-cart-btn"
           onClick={() => setIsCartOpen(true)}
-          style={{ position: 'relative', background: '#2563eb', color: '#fff', border: 'none', padding: '10px 20px', borderRadius: '10px', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', fontWeight: '600' }}
+          style={{ position: 'relative', background: '#2563eb', color: '#fff', border: 'none', padding: '10px 20px', borderRadius: '10px', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', fontWeight: '600', whiteSpace: 'nowrap', flexShrink: 0 }}
         >
           <ShoppingBag size={18} />
           <span>Cart</span>
@@ -1338,10 +1340,11 @@ function Storefront({ onLogout }) {
       </nav>
 
       {/* Main Catalog Grid */}
-      <div style={{ maxWidth: '1280px', margin: '32px auto', padding: '0 24px' }}>
+      <div className="sc-main-wrap" style={{ maxWidth: '1280px', margin: '32px auto', padding: '0 24px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '16px', marginBottom: '28px' }}>
-          <div style={{ display: 'flex', gap: '10px', overflowX: 'auto', flexWrap: 'wrap' }}>
+          <div className="sc-category-bar">
             <button
+              className="sc-category-pill"
               onClick={() => setSelectedCategory('all')}
               style={{
                 padding: '8px 18px',
@@ -1366,6 +1369,7 @@ function Storefront({ onLogout }) {
               return (
                 <button
                   key={cat.id}
+                  className="sc-category-pill"
                   onClick={() => setSelectedCategory(cat.name)}
                   style={{
                     padding: '8px 18px',
@@ -1399,7 +1403,7 @@ function Storefront({ onLogout }) {
         </div>
 
         {orderSuccess && (
-          <div style={{ background: '#ecfdf5', border: '1px solid #6ee7b7', padding: '18px 24px', borderRadius: '12px', marginBottom: '28px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+          <div style={{ background: '#ecfdf5', border: '1px solid #6ee7b7', padding: '18px 24px', borderRadius: '12px', marginBottom: '28px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
               <CheckCircle color="#059669" size={28} />
               <div>
@@ -1414,7 +1418,7 @@ function Storefront({ onLogout }) {
         )}
 
         {/* Product Cards */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '28px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: '24px' }}>
           {filteredProducts.length === 0 ? (
             <div style={{ gridColumn: '1/-1', textAlign: 'center', padding: '60px 0', color: '#64748b' }}>
               <Layers size={48} style={{ margin: '0 auto 12px', opacity: 0.5 }} />
@@ -1548,7 +1552,7 @@ function Storefront({ onLogout }) {
       {/* DIRECT BUY NOW MODAL */}
       {buyNowProduct && (
         <div style={{ position: 'fixed', inset: 0, background: 'rgba(15, 23, 42, 0.6)', backdropFilter: 'blur(4px)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 90, padding: '20px' }}>
-          <div style={{ background: '#ffffff', borderRadius: '16px', maxWidth: '460px', width: '100%', padding: '28px', color: '#0f172a', position: 'relative', boxShadow: '0 20px 25px -5px rgba(0,0,0,0.3)' }}>
+          <div style={{ background: '#ffffff', borderRadius: '16px', maxWidth: '460px', width: '100%', padding: '28px', color: '#0f172a', position: 'relative', boxShadow: '0 20px 25px -5px rgba(0,0,0,0.3)', maxHeight: '90vh', overflowY: 'auto' }}>
             <button
               onClick={() => setBuyNowProduct(null)}
               style={{ position: 'absolute', top: '16px', right: '16px', background: 'none', border: 'none', cursor: 'pointer', color: '#64748b' }}
@@ -1601,11 +1605,11 @@ function Storefront({ onLogout }) {
                 placeholder="Promo Code (SAVE10 / VIP20)"
                 value={buyNowPromoCode}
                 onChange={(e) => setBuyNowPromoCode(e.target.value)}
-                style={{ flexGrow: 1, padding: '9px 12px', borderRadius: '8px', border: '1px solid #cbd5e1', outline: 'none', fontSize: '0.85rem' }}
+                style={{ flexGrow: 1, minWidth: 0, padding: '9px 12px', borderRadius: '8px', border: '1px solid #cbd5e1', outline: 'none', fontSize: '0.85rem' }}
               />
               <button
                 type="submit"
-                style={{ padding: '9px 16px', background: '#0f172a', color: '#fff', border: 'none', borderRadius: '8px', cursor: 'pointer', fontSize: '0.85rem', fontWeight: 'bold' }}
+                style={{ padding: '9px 16px', background: '#0f172a', color: '#fff', border: 'none', borderRadius: '8px', cursor: 'pointer', fontSize: '0.85rem', fontWeight: 'bold', flexShrink: 0 }}
               >
                 Apply
               </button>
@@ -1817,17 +1821,17 @@ function Storefront({ onLogout }) {
                 </div>
               ) : (
                 cart.map((item) => (
-                  <div key={item.id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px', padding: '12px', borderRadius: '10px', background: '#f8fafc', border: '1px solid #e2e8f0' }}>
-                    <div>
+                  <div key={item.id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px', padding: '12px', borderRadius: '10px', background: '#f8fafc', border: '1px solid #e2e8f0', gap: '8px' }}>
+                    <div style={{ minWidth: 0 }}>
                       <h4 style={{ margin: '0 0 4px', fontSize: '0.95rem' }}>{item.name}</h4>
                       <div style={{ fontSize: '0.85rem', color: '#64748b' }}>${item.price} each</div>
                     </div>
 
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexShrink: 0 }}>
                       <button onClick={() => updateQuantity(item.id, -1)} style={{ padding: '4px 6px', border: '1px solid #cbd5e1', borderRadius: '6px', background: '#fff', cursor: 'pointer' }}><Minus size={12} /></button>
                       <span style={{ fontWeight: '700', minWidth: '20px', textAlign: 'center' }}>{item.quantity}</span>
                       <button onClick={() => updateQuantity(item.id, 1)} style={{ padding: '4px 6px', border: '1px solid #cbd5e1', borderRadius: '6px', background: '#fff', cursor: 'pointer' }}><Plus size={12} /></button>
-                      <button onClick={() => removeFromCart(item.id)} style={{ padding: '4px', border: 'none', background: 'none', color: '#ef4444', cursor: 'pointer', marginLeft: '6px' }}><Trash2 size={16} /></button>
+                      <button onClick={() => removeFromCart(item.id)} style={{ padding: '4px', border: 'none', background: 'none', color: '#ef4444', cursor: 'pointer', marginLeft: '4px' }}><Trash2 size={16} /></button>
                     </div>
                   </div>
                 ))
@@ -1842,9 +1846,9 @@ function Storefront({ onLogout }) {
                     placeholder="Promo Code (SAVE10)"
                     value={promoCode}
                     onChange={(e) => setPromoCode(e.target.value)}
-                    style={{ flexGrow: 1, padding: '8px 12px', borderRadius: '8px', border: '1px solid #cbd5e1', outline: 'none', fontSize: '0.85rem' }}
+                    style={{ flexGrow: 1, minWidth: 0, padding: '8px 12px', borderRadius: '8px', border: '1px solid #cbd5e1', outline: 'none', fontSize: '0.85rem' }}
                   />
-                  <button type="submit" style={{ padding: '8px 14px', background: '#0f172a', color: '#fff', border: 'none', borderRadius: '8px', cursor: 'pointer', fontSize: '0.85rem', fontWeight: 'bold' }}>
+                  <button type="submit" style={{ padding: '8px 14px', background: '#0f172a', color: '#fff', border: 'none', borderRadius: '8px', cursor: 'pointer', fontSize: '0.85rem', fontWeight: 'bold', flexShrink: 0 }}>
                     Apply
                   </button>
                 </form>
@@ -1948,8 +1952,8 @@ function Storefront({ onLogout }) {
       {/* Quick View Modal */}
       {quickViewProduct && (
         <div style={{ position: 'fixed', inset: 0, background: 'rgba(15, 23, 42, 0.6)', backdropFilter: 'blur(4px)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 60, padding: '20px' }}>
-          <div style={{ background: '#fff', borderRadius: '16px', maxWidth: '680px', width: '100%', overflow: 'hidden', display: 'grid', gridTemplateColumns: '1fr 1fr', position: 'relative' }}>
-            <button onClick={() => setQuickViewProduct(null)} style={{ position: 'absolute', top: '16px', right: '16px', background: '#f1f5f9', border: 'none', borderRadius: '50%', width: '32px', height: '32px', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><X size={18} /></button>
+          <div className="sc-quickview-card">
+            <button onClick={() => setQuickViewProduct(null)} style={{ position: 'absolute', top: '16px', right: '16px', background: '#f1f5f9', border: 'none', borderRadius: '50%', width: '32px', height: '32px', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 2 }}><X size={18} /></button>
             <div style={{ background: '#f8fafc', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '20px' }}>
               {formatImageUrl(quickViewProduct) ? (
                 <img
